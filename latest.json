@@ -1,10 +1,10 @@
 {
-  "version": "3.10.20",
-  "notes": "SangLink v3.10.20: Cập nhật gói PandaHelper_1.15_11.26.ipa mới để cài WDA.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.20/SangLink-Patch-v3.10.20.zip",
-  "patch_sha256": "4ff64990f4b37ea0ce67fae12800ae3c65b58b4fec0f335ac5ea8a3a9aa42403",
+  "version": "3.10.21",
+  "notes": "SangLink v3.10.21: Sửa lỗi điều khiển vuốt/chạm trên iPhone 8+ với gói PandaHelper mới.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.21/SangLink-Patch-v3.10.21.zip",
+  "patch_sha256": "80b577d32cc40e69eb8a3d26929b775dbae66a0a0b8a42a567624f8f8f8dd6ca",
   "patch_size_mb": 34.72,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.20/SangLink-Setup-v3.10.20.zip",
-  "full_sha256": "be7acb2ac381c326cfa335ed5303ec939f65875686649a6aedfc6185016b718c",
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.21/SangLink-Setup-v3.10.21.zip",
+  "full_sha256": "5fab99a572deeca89e2bc38f554d1dea778fb470c8a25dc0ad502b35823553d9",
   "full_size_mb": 59.77
 }
