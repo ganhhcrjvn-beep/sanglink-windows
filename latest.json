@@ -1,10 +1,10 @@
 {
-  "version": "3.10.22",
-  "notes": "SangLink v3.10.22: Sửa lỗi nhấp nháy popup Mua VIP / thanh toán key khi đang cắm nhiều iPhone.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.22/SangLink-Patch-v3.10.22.zip",
-  "patch_sha256": "075388a860654a44e85dcecfbb616264dc650081b801fce720ab994686e6eb92",
+  "version": "3.10.23",
+  "notes": "SangLink v3.10.23: Sửa triệt để lỗi nhấp nháy bảng Gói VIP (tắt blur(20px) & auto-slide carousel trên .theModelContainer).",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.23/SangLink-Patch-v3.10.23.zip",
+  "patch_sha256": "01c84a4bc06e607f3d167672d70f8439586909e25d286253bc24d8594a79bb51",
   "patch_size_mb": 34.77,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.22/SangLink-Setup-v3.10.22.zip",
-  "full_sha256": "4257c4b7bab5909344ed2e023d228d64a61c1bc1e72f1ed6e31f8d12a9025797",
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.23/SangLink-Setup-v3.10.23.zip",
+  "full_sha256": "7ea9fde9cb2d82fe01cd71a1b8a2839a9f424588eb02fe25bfbbd29ae3b7d392",
   "full_size_mb": 59.77
 }
