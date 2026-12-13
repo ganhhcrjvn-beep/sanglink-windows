@@ -1,10 +1,10 @@
 {
-  "version": "3.10.26",
-  "notes": "SangLink v3.10.26: Sửa tiêu đề web, màn hình lớn nét 100%, vuốt 1 trang không lố, và Buộc đóng ứng dụng tức thì.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.26/SangLink-Patch-v3.10.26.zip",
-  "patch_sha256": "afddfa84e510251a0c1e0de47f38928cbdc1b2b1c06a846a9948b97a55623428",
+  "version": "3.10.27",
+  "notes": "SangLink v3.10.27: Thanh top web gọn trống, màn hình lớn nét chuẩn Xiaowei, nút Home về trang đầu iOS, và Buộc đóng ứng dụng nhiều máy song song.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.27/SangLink-Patch-v3.10.27.zip",
+  "patch_sha256": "9c473622d99c7afc3f5993228a7c3c8cd3698da74e7d7ebb8839591cab2e12c5",
   "patch_size_mb": 22.56,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.26/SangLink-Setup-v3.10.26.zip",
-  "full_sha256": "f4f41cda128df33e500a460434d176a8c385238b0db1cdc39014fa9eab267367",
-  "full_size_mb": 53.64
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.27/SangLink-Setup-v3.10.27.zip",
+  "full_sha256": "897dd3a1cdce38c78b76037a2eec7767a154956758cc770f6ddc431bb2f083ec",
+  "full_size_mb": 53.65
 }
