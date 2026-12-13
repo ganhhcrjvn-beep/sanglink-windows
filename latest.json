@@ -1,10 +1,10 @@
 {
-  "version": "3.10.24",
-  "notes": "SangLink v3.10.24: Sửa lỗi không điều khiển, không đóng/buộc đóng ứng dụng và lỗi HTTP 404 Cấu hình thiết bị trên PandaHelper 1.15.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.24/SangLink-Patch-v3.10.24.zip",
-  "patch_sha256": "178380ffdf125c155f5b8c2b0bf25d9116d476266e98bd6d0b878a86620c8665",
-  "patch_size_mb": 34.77,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.24/SangLink-Setup-v3.10.24.zip",
-  "full_sha256": "64dd6ab0fcb90f5ed20ae023572593d9d43e1693208301f38398fc29f711937b",
-  "full_size_mb": 59.77
+  "version": "3.10.25",
+  "notes": "SangLink v3.10.25: Direct loopback MJPEG streaming, WDA lock isolation & fast touch recovery, và kéo/cuộn trực tiếp thời gian thực.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.25/SangLink-Patch-v3.10.25.zip",
+  "patch_sha256": "69ff518b39f18a497fba8ab0af143cb4f945fdd695bc73d33d3f13c0cc30b78b",
+  "patch_size_mb": 22.56,
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.25/SangLink-Setup-v3.10.25.zip",
+  "full_sha256": "09c60d596cc81f7becf95408160227a4a091df28a5783c9c4468acece1d55b35",
+  "full_size_mb": 53.64
 }
