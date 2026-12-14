@@ -1,10 +1,10 @@
 {
-  "version": "3.10.30",
-  "notes": "SangLink v3.10.30: Giao diện chủ đề Giáng Sinh với hiệu ứng tuyết rơi, đèn nháy và câu chúc đa ngôn ngữ trên thanh tiêu đề.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.30/SangLink-Patch-v3.10.30.zip",
-  "patch_sha256": "2fdf94ed1fca7423dfd82ae8312b70a69c94ea73b70226d4dd77458204f48502",
+  "version": "3.10.31",
+  "notes": "SangLink v3.10.31: Sửa layout responsive thanh tiêu đề Giáng Sinh khi thu nhỏ cửa sổ, chữ chạy liền mạch không bị cắt.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.31/SangLink-Patch-v3.10.31.zip",
+  "patch_sha256": "b86d78adaf49a639c9cb7a8cf9df3bfeed415473ee6b1a1774a02ab1198962d7",
   "patch_size_mb": 22.57,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.30/SangLink-Setup-v3.10.30.zip",
-  "full_sha256": "06380e9f6d20845b1102b18082f7374723112ee5d657cde9cf4461ecfe12efaf",
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.31/SangLink-Setup-v3.10.31.zip",
+  "full_sha256": "3803756ad3f18271e53b4c1ee961cc80a457e3c3cd70fcab8417c351c5679daf",
   "full_size_mb": 53.65
 }
