@@ -1,10 +1,10 @@
 {
-  "version": "3.10.28",
-  "notes": "SangLink v3.10.28: Giải mã RSA sessionId chuẩn Xiaowei giúp màn hình chính nét 100% (mjpegScalingFactor=100, quality=90).",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.28/SangLink-Patch-v3.10.28.zip",
-  "patch_sha256": "8cd0ea3629887bfd20a3e7c6749e97b02d0fb3807565c671df727eacdc1ce5c1",
-  "patch_size_mb": 22.56,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.28/SangLink-Setup-v3.10.28.zip",
-  "full_sha256": "e74441d2ddc1f47608fb869c85e9cf4ece0d621ab363bf2d11c7cc7563e267e6",
+  "version": "3.10.29",
+  "notes": "SangLink v3.10.29: Thêm hàng thông báo chạy chữ đa ngôn ngữ trên thanh tiêu đề kêu gọi cập nhật phiên bản mới nhất.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.29/SangLink-Patch-v3.10.29.zip",
+  "patch_sha256": "69b41a1c998e8434e0322bd74b81e7e2c8b6c42c879a2452e43a04aa7689dffd",
+  "patch_size_mb": 22.57,
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.29/SangLink-Setup-v3.10.29.zip",
+  "full_sha256": "622f7307ba0911d646b2c5e52ab728363484bd91d8c9d87525a6eb6ea584a056",
   "full_size_mb": 53.65
 }
