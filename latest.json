@@ -1,10 +1,10 @@
 {
-  "version": "4.0.1",
-  "notes": "SangLink v4.0.1: Khôi phục độ nét Màn hình chính 100/75 @ 30fps như bản cũ, tự refresh sessionId WDA và reconnect luồng MJPEG :9100 khi mở/đóng màn hình chính.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.1/SangLink-Patch-v4.0.1.zip",
-  "patch_sha256": "92d4ba04e58f301ae05ba750bac440fa1c834ee87493dd563cd0074a829dd6a1",
-  "patch_size_mb": 82.35,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.1/SangLink-Setup-v4.0.1.zip",
-  "full_sha256": "3cd0bf69c83d9941d7c7f106fc466b4e7534f27b21378abdfbd4683f3f2f91b3",
-  "full_size_mb": 48.92
+    "version":  "4.0.2",
+    "notes":  "SangLink v4.0.2: Sua dung hinh trong khi dien thoai van vuot (WebView2 auto-retry + WS re-push), xoa bao sai Thieu WDA (3 lan kiem tra lien tiep), sua loi Buoc ket noi WDA/PandaHelper v1.15, dong bo net 100/75@30fps cho man hinh chinh va giam tre cam ung.",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.2/SangLink-Patch-v4.0.2.zip",
+    "patch_sha256":  "1351a8ab65f72d81112389cb31b1df85f194fdb300d46b12b5a7335c115c173c",
+    "patch_size_mb":  82.37,
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.2/SangLink-Setup-v4.0.2.zip",
+    "full_sha256":  "cbc74076f1709f32e692077c7aaceb617b9d98d9760582bd45c4ac2d4c70aae0",
+    "full_size_mb":  48.93
 }
