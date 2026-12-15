@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.3",
-    "notes":  "SangLink v4.0.3: Sua dut diem deadlock probe_alive khien MJPEG :9100 bi rot ve /screenshot 0.25 FPS, bam cham truc tiep /wda/tap \u0026 /wda/touchAndHold1 bo qua 404 /wda/tap/0 + delay 45ms, keo muot theo van toc ngon tay, dong bo thanh truot Do net / FPS luoi nho va dieu khien song song da thiet bi nhu Xiaowei.",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.3/SangLink-Patch-v4.0.3.zip",
-    "patch_sha256":  "18f8328cf61bd68181abbc469d8487eace9f9cacf474900078c5b6fed12f252a",
-    "patch_size_mb":  82.38,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.3/SangLink-Setup-v4.0.3.zip",
-    "full_sha256":  "35a8b07b3ab661aca091426b143afeebc6b601c9500c8fa63b877aceac448d13",
-    "full_size_mb":  48.94
+    "version":  "4.0.4",
+    "notes":  "SangLink v4.0.4: Dong bo 1:1 co che dieu khien nhu Xiaowei (8 key /appium/settings, luoi nho len toi 100/40 @ 24fps va Man hinh chinh 100/75 @ 30fps, keo tha cong bang W3C /actions pointerMove lien tuc, clipboard pushPasteboard/pullPasteboard, giu MJPEG :9100 am 30s).",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.4/SangLink-Patch-v4.0.4.zip",
+    "patch_sha256":  "117375a67816f604a3eb8e440ed963da93870cee9ea3f725d7b54c539b58a18e",
+    "patch_size_mb":  82.39,
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.4/SangLink-Setup-v4.0.4.zip",
+    "full_sha256":  "4d984a3c812d184780604112f268ca3b9881c00acefb10a71b7be3fdb831cf71",
+    "full_size_mb":  48.95
 }
