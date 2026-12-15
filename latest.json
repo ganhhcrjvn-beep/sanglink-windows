@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.4",
-    "notes":  "SangLink v4.0.4: Dong bo 1:1 co che dieu khien nhu Xiaowei (8 key /appium/settings, luoi nho len toi 100/40 @ 24fps va Man hinh chinh 100/75 @ 30fps, keo tha cong bang W3C /actions pointerMove lien tuc, clipboard pushPasteboard/pullPasteboard, giu MJPEG :9100 am 30s).",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.4/SangLink-Patch-v4.0.4.zip",
-    "patch_sha256":  "117375a67816f604a3eb8e440ed963da93870cee9ea3f725d7b54c539b58a18e",
-    "patch_size_mb":  82.39,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.4/SangLink-Setup-v4.0.4.zip",
-    "full_sha256":  "4d984a3c812d184780604112f268ca3b9881c00acefb10a71b7be3fdb831cf71",
+    "version":  "4.0.5",
+    "notes":  "SangLink v4.0.5: Phan loai va nhom danh sach thiet bi quet theo dong may (iPhone 6s, 7, 8...) va phien ban iOS trong Hop cong cu VIP; them vung/ngon ngu Indonesia (ID, Asia/Jakarta) vao Bo qua thiet lap.",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.5/SangLink-Patch-v4.0.5.zip",
+    "patch_sha256":  "7d9fbabbe01caf7eae497c437f8f1cd8387c23a7c5cae22e7fb39fce0a825618",
+    "patch_size_mb":  82.4,
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.5/SangLink-Setup-v4.0.5.zip",
+    "full_sha256":  "fdff995d7e930c56bbe2537a0287c80259a7917f966508b047b0445ad1da917b",
     "full_size_mb":  48.95
 }
