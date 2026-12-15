@@ -1,10 +1,10 @@
 {
-  "version": "4.0.0",
-  "notes": "SangLink v4.0.0: Kiến trúc mới Native Tauri v2 (Rust + Tokio core như Xiaowei) kết hợp đầy đủ tính năng VIP/Tài khoản SangLink — stream MJPEG zero-GIL mượt, chạm/vuốt ổn định trên dàn nhiều máy.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.0/SangLink-Patch-v4.0.0.zip",
-  "patch_sha256": "5cc0b2ad16c5812366dfe96669d9e5f13c0af6f69f3a72882cede0060f0f5bb2",
+  "version": "4.0.1",
+  "notes": "SangLink v4.0.1: Khôi phục độ nét Màn hình chính 100/75 @ 30fps như bản cũ, tự refresh sessionId WDA và reconnect luồng MJPEG :9100 khi mở/đóng màn hình chính.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.1/SangLink-Patch-v4.0.1.zip",
+  "patch_sha256": "92d4ba04e58f301ae05ba750bac440fa1c834ee87493dd563cd0074a829dd6a1",
   "patch_size_mb": 82.35,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.0/SangLink-Setup-v4.0.0.zip",
-  "full_sha256": "fc4567fd614e64da918db6ae83759cfd1b08ace9fd3933166ba17d5a7990b4d0",
-  "full_size_mb": 48.91
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.1/SangLink-Setup-v4.0.1.zip",
+  "full_sha256": "3cd0bf69c83d9941d7c7f106fc466b4e7534f27b21378abdfbd4683f3f2f91b3",
+  "full_size_mb": 48.92
 }
