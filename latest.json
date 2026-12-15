@@ -1,10 +1,10 @@
 {
-  "version": "3.10.32",
-  "notes": "SangLink v3.10.32: Fix Buộc kết nối WDA cho Panda mới, đồng bộ Màn hình lớn 100% (1-luồng Fan-Out) và giảm lag WDA trên dàn 40+ máy.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.32/SangLink-Patch-v3.10.32.zip",
-  "patch_sha256": "099b365f71336678dc8d5d85ab841846bebc614cafcacd9da3b4a9788c5a56d4",
-  "patch_size_mb": 22.57,
-  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.10.32/SangLink-Setup-v3.10.32.zip",
-  "full_sha256": "221e722f38ed752473a2ddcbd3b7f4d71ec9d6a3ad1cef45fd38980b1eea7286",
-  "full_size_mb": 53.66
+  "version": "4.0.0",
+  "notes": "SangLink v4.0.0: Kiến trúc mới Native Tauri v2 (Rust + Tokio core như Xiaowei) kết hợp đầy đủ tính năng VIP/Tài khoản SangLink — stream MJPEG zero-GIL mượt, chạm/vuốt ổn định trên dàn nhiều máy.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.0/SangLink-Patch-v4.0.0.zip",
+  "patch_sha256": "5cc0b2ad16c5812366dfe96669d9e5f13c0af6f69f3a72882cede0060f0f5bb2",
+  "patch_size_mb": 82.35,
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.0/SangLink-Setup-v4.0.0.zip",
+  "full_sha256": "fc4567fd614e64da918db6ae83759cfd1b08ace9fd3933166ba17d5a7990b4d0",
+  "full_size_mb": 48.91
 }
