@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.6",
-    "notes":  "SangLink v4.0.6: Sua loi tu tat app (0xc0000409) khi goi tokio::spawn tren luong WebView2 (switch_direction, app_stop, action_play), bao ve clamp toa do va ghi log rust_panic.log.",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.6/SangLink-Patch-v4.0.6.zip",
-    "patch_sha256":  "65ee7971d62f9ec3d35c684b17e0f3ac9dd42a737cfad58dabd159cade8f1614",
+    "version":  "4.0.7",
+    "notes":  "SangLink v4.0.7: Sua triet de loi nhan ban zombie DeviceSession/MjpegProxy gay nghẽn usbmuxd (213 ket noi 27015), lag toan dan va do dieu khien may; gom su kien Attached/Detached 120ms khi cam box USB.",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.7/SangLink-Patch-v4.0.7.zip",
+    "patch_sha256":  "7bb24ebd539a6cf0741250754a048e0b7386674e0917c0dbd7ab06658ff22e3f",
     "patch_size_mb":  82.39,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.6/SangLink-Setup-v4.0.6.zip",
-    "full_sha256":  "395ed93bd7522e1ced07b3ef3060aa39c2a226df2078412491b11a6eee6b3aad",
-    "full_size_mb":  48.95
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.7/SangLink-Setup-v4.0.7.zip",
+    "full_sha256":  "fd76b977a844ebf6b2a1816e2c276b9ad5546d4f83de49765f1cec94fa5ee8a8",
+    "full_size_mb":  48.96
 }
