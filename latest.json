@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.11",
-    "notes":  "SangLink v4.0.11: Sua triet de loi mat VIP luc vua mo app (cho sanglink_vip.exe san sang truoc khi tra ket qua get_device_info / check_client_token).",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.11/SangLink-Patch-v4.0.11.zip",
-    "patch_sha256":  "6a551a5bc2ac08cf9129bbcd6ac1bd2a7f095eb16f35e6ad9d810e9415014e8c",
+    "version":  "4.0.12",
+    "notes":  "SangLink v4.0.12: Tam dung giai ma MJPEG tren WebView2 chi khi thu gon han xuong khay he thong (giam CPU ve ~0-1% luc an khay, mo lai la full FPS tuc thi).",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Patch-v4.0.12.zip",
+    "patch_sha256":  "c63ee9333f349af998e33db5750c969bf67dcd85ccac5c0be3eb213537294e71",
     "patch_size_mb":  82.46,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.11/SangLink-Setup-v4.0.11.zip",
-    "full_sha256":  "d404823d5742172d8983c80ba3c9106cda0b33b647fec74d3eea2b7c1b4125ea",
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Setup-v4.0.12.zip",
+    "full_sha256":  "f0bbdb6660e5585b92480cf1c2f11466f2a671eff3cf3495bd9a78a6b46ddde3",
     "full_size_mb":  48.98
 }
