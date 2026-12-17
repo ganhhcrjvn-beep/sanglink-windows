@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.10",
-    "notes":  "SangLink v4.0.10: Sua triet de loi tut FPS cua v4.0.9 — go bo bop FPS window_hidden/fps_cap, khoi phuc full 30 FPS man hinh lon va giu nguyen Zero-copy MJPEG, vuot truc tiep pressAndDragWithVelocity1, tap touchAndHold1, Open API 33333.",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.10/SangLink-Patch-v4.0.10.zip",
-    "patch_sha256":  "1fdab9c1c2e53f16ecb50fc91945cd041bf842e5bbc32523ba9e3f8943ec0f2f",
+    "version":  "4.0.11",
+    "notes":  "SangLink v4.0.11: Sua triet de loi mat VIP luc vua mo app (cho sanglink_vip.exe san sang truoc khi tra ket qua get_device_info / check_client_token).",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.11/SangLink-Patch-v4.0.11.zip",
+    "patch_sha256":  "6a551a5bc2ac08cf9129bbcd6ac1bd2a7f095eb16f35e6ad9d810e9415014e8c",
     "patch_size_mb":  82.46,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.10/SangLink-Setup-v4.0.10.zip",
-    "full_sha256":  "d7718f6748b5879c8d56ef5ff656249ca53ef6c2502604ec17e4caaaaf18779f",
-    "full_size_mb":  48.97
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.11/SangLink-Setup-v4.0.11.zip",
+    "full_sha256":  "d404823d5742172d8983c80ba3c9106cda0b33b647fec74d3eea2b7c1b4125ea",
+    "full_size_mb":  48.98
 }
