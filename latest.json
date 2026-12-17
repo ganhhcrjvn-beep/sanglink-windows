@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.8",
-    "notes":  "SangLink v4.0.8: Toi uu do muot \u0026 on dinh ngang Xiaowei — vuot truc tiep pressAndDragWithVelocity1, MJPEG khong nhay/reload, uu tien tap touchAndHold1, bo lenh nang Main Thread WDA, Semaphore launch WDA, Open API cong 33333, WDA importPhoto/importVideo/copy/paste va hook iOS 17+.",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.8/SangLink-Patch-v4.0.8.zip",
-    "patch_sha256":  "f1badc9c9ffd577edb1edcaa9869c3633b1af949a194e15be8ab0884dc6ba29c",
+    "version":  "4.0.9",
+    "notes":  "SangLink v4.0.9: Cat giam 60-90% CPU/RAM WebView2 khi an/thu gon cua so, cuon khuat o may hoac mo man hinh lon; Zero-copy MJPEG (write_vectored); lock-free profile va tinh gon luong nen.",
+    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.9/SangLink-Patch-v4.0.9.zip",
+    "patch_sha256":  "680883877b1877618437a74e2d32e782760d4051c75fe5b853f00f787a15ad89",
     "patch_size_mb":  82.46,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.8/SangLink-Setup-v4.0.8.zip",
-    "full_sha256":  "eb5907e0163d20edd5e32b4aa05df673995231d762ff1d4b404bf801d313825b",
+    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.9/SangLink-Setup-v4.0.9.zip",
+    "full_sha256":  "9da3ea2d2831eadd4edc730012913fe9d0f22e4e9fa272355968a02ac9ba338b",
     "full_size_mb":  48.98
 }
